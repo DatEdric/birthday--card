@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#191528" />
+    <meta
+      name="description"
+      content="A playful 3D birthday celebration and a special card for Lý Đăng Khoa."
+    />
+    <title>Happy Birthday, Lý Đăng Khoa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="experience">
+      <canvas id="birthday-scene" aria-label="Interactive 3D birthday party"></canvas>
+      <div class="scene-wash" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <button class="wordmark" id="home-button" type="button" aria-label="Reset the scene">
+          <span class="wordmark-mark" aria-hidden="true">✦</span>
+          <span>little<span>joy</span></span>
+        </button>
+        <div class="topbar-actions">
+          <button class="quiet-button" id="motion-button" type="button" aria-pressed="false">
+            <span class="motion-indicator" aria-hidden="true"></span>
+            <span id="motion-label">Pause motion</span>
+          </button>
+          <button class="icon-button" id="camera-button" type="button" aria-label="Reset view" title="Reset view">
+            <span aria-hidden="true">⟳</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow"><span aria-hidden="true">✷</span> A LITTLE CELEBRATION FOR YOU</p>
+        <h1 id="page-title">Happy Birthday<br /><em>Lý Đăng Khoa</em></h1>
+        <p class="event-date"><span aria-hidden="true">✦</span> 17 / 12 / 2026 <span aria-hidden="true">✦</span></p>
+        <p class="intro">Tap a balloon, light the candles, then open your birthday card.</p>
+      </section>
+
+      <div class="scene-instructions" aria-hidden="true">
+        <span class="drag-icon">↔</span>
+        <span>DRAG TO EXPLORE <i></i> TAP THE DECORATIONS</span>
+      </div>
+
+      <section class="action-area" aria-label="Open birthday card">
+        <button class="open-button" id="open-card-button" type="button">
+          <span class="button-sparkle" aria-hidden="true">✧</span>
+          <span>Open your card</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="surprise-button" id="surprise-button" type="button">
+          <span aria-hidden="true">✳</span> More confetti
+        </button>
+      </section>
+
+      <div class="scene-toast" id="scene-toast" role="status" aria-live="polite"></div>
+
+      <footer class="footer">
+        <span>MADE WITH A LITTLE EXTRA LOVE</span>
+        <span class="footer-center" aria-hidden="true">✦ &nbsp; ✦ &nbsp; ✦</span>
+        <span>HAPPY BIRTHDAY <b aria-hidden="true">♥</b></span>
+      </footer>
+
+      <div class="modal-backdrop" id="wish-modal" hidden>
+        <section class="wish-card" role="dialog" aria-modal="true" aria-labelledby="typed-title">
+          <button class="modal-close" id="close-modal-button" type="button" aria-label="Close card">×</button>
+          <div class="wish-card-decoration decoration-top" aria-hidden="true">✿</div>
+          <div class="wish-card-decoration decoration-bottom" aria-hidden="true">✧</div>
+          <p class="wish-kicker" id="wish-kicker"></p>
+          <h2 class="typed-heading" id="typed-title">
+            <span id="typed-title-text"></span><span class="typing-cursor" aria-hidden="true"></span>
+          </h2>
+          <p class="typed-message" id="typed-message"></p>
+          <div class="wish-card-signoff" id="typed-signoff"></div>
+          <div class="wish-card-actions">
+            <button class="replay-button" id="replay-button" type="button">
+              <span aria-hidden="true">↻</span> Read the wish again
+            </button>
+            <span class="tiny-heart" aria-hidden="true">♥</span>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
